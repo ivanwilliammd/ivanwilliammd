@@ -105,28 +105,28 @@ shipped work rose. This block therefore measures **what landed** — commits, pu
 repositories touched — and whether the services behind them are answering right now.
 
 <!--METRICS:START-->
-**Window:** last 30 days · updated 2026-12-03 21:00 UTC
+**Window:** last 30 days · updated 2026-12-04 10:40 UTC
 
 | Shipped | Count |
 |---|---:|
-| Commits | **1441** |
-| Pull requests opened | **50** |
-| Pull requests merged | **45** |
+| Commits | **1418** |
+| Pull requests opened | **27** |
+| Pull requests merged | **26** |
 | Reviews given | **0** |
 | Active days | **30/30** |
 | Private contributions | **0** (names withheld) |
-| Repositories touched | **37** |
+| Repositories touched | **41** |
 
 **Where the work landed**
 
 *Private — names withheld*
 
 ```
-private repo #1                     245  ██████████████████
-private repo #2                     157  ████████████░░░░░░
+private repo #1                     246  ██████████████████
+private repo #2                     157  ███████████░░░░░░░
 private repo #3                     107  ████████░░░░░░░░░░
-private repo #4                      60  ████░░░░░░░░░░░░░░
-private repo #5                      52  ████░░░░░░░░░░░░░░
+private repo #4                      61  ████░░░░░░░░░░░░░░
+private repo #5                      53  ████░░░░░░░░░░░░░░
 ```
 
 *Public*
@@ -139,7 +139,7 @@ satusehat-integration-node           91  ██████████░░░
 ivanwilliammd.github.io              10  █░░░░░░░░░░░░░░░░░
 ```
 
-31 private repositories · 905 commits (names withheld)
+35 private repositories · 915 commits (names withheld)
 
 **Languages by bytes in those repositories**
 
@@ -156,16 +156,16 @@ Rust         ███░░░░░░░░░░░░░░░    0.94 MB
 
 | Service | Code | Latency |
 |---|---:|---:|
-| Portfolio site | OK | 1141 ms |
-| IVAI | OK | 896 ms |
-| IVAI Link | OK | 859 ms |
-| SmarTerm | OK | 1274 ms |
-| SmartClaim | OK | 884 ms |
-| WISH | OK | 526 ms |
-| Clinix | OK | 1257 ms |
-| SPECTRA | OK | 1194 ms |
-| Pay | OK | 2924 ms |
-| IvanMD Identity | OK | 3619 ms |
+| Portfolio site | OK | 861 ms |
+| IVAI | OK | 863 ms |
+| IVAI Link | OK | 1031 ms |
+| SmarTerm | OK | 907 ms |
+| SmartClaim | OK | 842 ms |
+| WISH | OK | 467 ms |
+| Clinix | OK | 1099 ms |
+| SPECTRA | OK | 1125 ms |
+| Pay | OK | 2610 ms |
+| IvanMD Identity | OK | 1855 ms |
 
 <sub>Measured from the GitHub API and real HTTP responses — what shipped, not how long an editor was open. Refreshed daily by [`.github/workflows/metrics.yml`](.github/workflows/metrics.yml).</sub>
 <!--METRICS:END-->
