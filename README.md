@@ -233,3 +233,4 @@ clinical data platforms.
 <sub>© 2019–2026 Ivan William Harsono · Founder of <a href="https://meditechku.com">PT Meditech Konsulindo Utama</a> · <a href="https://ivai.app">IVAI</a></sub>
 
 </div>
+
