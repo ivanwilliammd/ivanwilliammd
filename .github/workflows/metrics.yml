@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Tests for the renderer
+        run: python3 -m unittest discover -s tests -v
+
       - name: Render telemetry into README
         env:
           # METRICS_TOKEN = PAT klasik (scope repo + read:user) supaya repo privat ikut

@@ -96,15 +96,19 @@ def list_owned_repos() -> list[dict]:
     return [r for r in repos if not r.get("fork") and r.get("full_name") != f"{OWNER}/{OWNER}"]
 
 
-def count_commits(full_name: str, since_iso: str) -> int:
-    """Commit oleh OWNER sejak tanggal tertentu; jumlahnya dibaca dari header Link."""
+def count_commits(full_name: str, since_iso: str) -> int | None:
+    """Commit oleh OWNER sejak tanggal tertentu; jumlahnya dibaca dari header Link.
+
+    `None` = panggilan gagal (rate limit/timeout). Mengembalikan 0 untuk kegagalan
+    membuat repo yang ramai tampil seperti repo sepi di README publik.
+    """
     q = urllib.parse.urlencode({"author": OWNER, "since": since_iso, "per_page": 1})
     try:
         with api_response(f"/repos/{full_name}/commits?{q}") as resp:
             body = json.loads(resp.read().decode() or "[]")
             link = resp.headers.get("Link") or ""
     except Exception:
-        return 0
+        return None
     if not body:
         return 0
     m = re.search(r'[?&]page=(\d+)>; rel="last"', link)
@@ -157,11 +161,14 @@ def collect_activity(days: int = 30) -> dict:
     # GitHub tidak mengirim nama repo privat lewat contributionsCollection, jadi
     # hitungan per repo diambil langsung. Butuh PAT; tanpa itu daftar tetap publik.
     computed: list[dict] = []
+    unmeasured = 0
     try:
         since_iso = since.isoformat().replace("+00:00", "Z")
         for item in list_owned_repos():
             n = count_commits(item["full_name"], since_iso)
-            if n:
+            if n is None:
+                unmeasured += 1
+            elif n:
                 computed.append({"name": item["full_name"], "private": bool(item["private"]), "commits": n})
     except Exception:
         computed = []
@@ -201,6 +208,8 @@ def collect_activity(days: int = 30) -> dict:
         # namanya disamarkan saat render.
         "repos": repos,
         "touched": len(repos),
+        # Repo yang hitungannya gagal dibaca. Bukan nol: total di bawah jadi batas bawah.
+        "unmeasured": unmeasured,
     }
 
 
@@ -257,6 +266,13 @@ def render(activity: dict, langs: list[tuple[str, int]], services: list[tuple[st
         f"| Repositories touched | **{activity.get('touched', len(activity['repos']))}** |",
     ]
 
+    if activity.get("unmeasured"):
+        rows += [
+            "",
+            f"*{activity['unmeasured']} repositories could not be counted (the API refused the call) — "
+            "the totals above are a floor, not the full picture.*",
+        ]
+
     if activity["repos"]:
         rows += ["", "**Where the work landed**"]
         private = [r for r in activity["repos"] if r["private"]][:5]
@@ -294,7 +310,8 @@ def render(activity: dict, langs: list[tuple[str, int]], services: list[tuple[st
 
     rows += ["", "**Live services** (HTTP code · latency, checked now)", "", "| Service | Code | Latency |", "|---|---:|---:|"]
     for name, code, ms in services:
-        mark = "OK" if 200 <= code < 400 else "DOWN" if code == 0 else str(code)
+        # 0 = tidak ada jawaban dari sini (timeout/DNS), bukan bukti layanan mati.
+        mark = "OK" if 200 <= code < 400 else "no answer" if code == 0 else str(code)
         rows.append(f"| {name} | {mark} | {ms} ms |")
 
     rows += [
