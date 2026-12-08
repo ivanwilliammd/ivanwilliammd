@@ -105,11 +105,11 @@ shipped work rose. This block therefore measures **what landed** — commits, pu
 repositories touched — and whether the services behind them are answering right now.
 
 <!--METRICS:START-->
-**Window:** last 30 days · updated 2026-12-07 02:34 UTC
+**Window:** last 30 days · updated 2026-12-08 07:07 UTC
 
 | Shipped | Count |
 |---|---:|
-| Commits | **1852** |
+| Commits | **1935** |
 | Pull requests opened | **7** |
 | Pull requests merged | **6** |
 | Reviews given | **0** |
@@ -122,11 +122,11 @@ repositories touched — and whether the services behind them are answering righ
 *Private — names withheld*
 
 ```
-private repo #1                     308  ██████████████████
-private repo #2                     245  ██████████████░░░░
-private repo #3                     158  █████████░░░░░░░░░
-private repo #4                     113  ███████░░░░░░░░░░░
-private repo #5                      78  █████░░░░░░░░░░░░░
+private repo #1                     377  ██████████████████
+private repo #2                     246  ████████████░░░░░░
+private repo #3                     158  ████████░░░░░░░░░░
+private repo #4                     111  █████░░░░░░░░░░░░░
+private repo #5                      82  ████░░░░░░░░░░░░░░
 ```
 
 *Public*
@@ -139,16 +139,16 @@ satusehat-integration-node           91  ██████████░░░
 ivanwilliammd.github.io              11  █░░░░░░░░░░░░░░░░░
 ```
 
-37 private repositories · 1349 commits (names withheld)
+37 private repositories · 1434 commits (names withheld)
 
 **Languages by bytes in those repositories**
 
 ```
-PHP          ██████████████████    7.80 MB
-Python       ████████░░░░░░░░░░    3.49 MB
+PHP          ██████████████████    7.76 MB
+Python       ████████░░░░░░░░░░    3.46 MB
+TypeScript   ███████░░░░░░░░░░░    3.11 MB
 Go           █████░░░░░░░░░░░░░    1.98 MB
-TypeScript   ███░░░░░░░░░░░░░░░    1.50 MB
-Vue          ███░░░░░░░░░░░░░░░    1.33 MB
+Vue          ███░░░░░░░░░░░░░░░    1.11 MB
 Rust         ██░░░░░░░░░░░░░░░░    0.94 MB
 ```
 
@@ -156,16 +156,16 @@ Rust         ██░░░░░░░░░░░░░░░░    0.94 MB
 
 | Service | Code | Latency |
 |---|---:|---:|
-| Portfolio site | OK | 977 ms |
-| IVAI | OK | 823 ms |
-| IVAI Link | OK | 1013 ms |
-| SmarTerm | OK | 1068 ms |
-| SmartClaim | OK | 980 ms |
-| WISH | OK | 417 ms |
-| Clinix | OK | 1322 ms |
-| SPECTRA | OK | 1200 ms |
-| Pay | OK | 2541 ms |
-| IvanMD Identity | OK | 1816 ms |
+| Portfolio site | OK | 1257 ms |
+| IVAI | OK | 1027 ms |
+| IVAI Link | OK | 1032 ms |
+| SmarTerm | OK | 1366 ms |
+| SmartClaim | OK | 1059 ms |
+| WISH | OK | 377 ms |
+| Clinix | OK | 1502 ms |
+| SPECTRA | OK | 1341 ms |
+| Pay | OK | 2867 ms |
+| IvanMD Identity | OK | 2343 ms |
 
 <sub>Measured from the GitHub API and real HTTP responses — what shipped, not how long an editor was open. Refreshed daily by [`.github/workflows/metrics.yml`](.github/workflows/metrics.yml).</sub>
 <!--METRICS:END-->
