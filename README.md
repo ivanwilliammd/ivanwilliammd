@@ -105,12 +105,12 @@ shipped work rose. This block therefore measures **what landed** — commits, pu
 repositories touched — and whether the services behind them are answering right now.
 
 <!--METRICS:START-->
-**Window:** last 30 days · updated 2026-12-13 09:07 UTC
+**Window:** last 30 days · updated 2026-12-14 09:31 UTC
 
 | Shipped | Count |
 |---|---:|
-| Commits | **2484** |
-| Pull requests opened | **32** |
+| Commits | **2515** |
+| Pull requests opened | **37** |
 | Pull requests merged | **24** |
 | Reviews given | **0** |
 | Active days | **30/30** |
@@ -122,7 +122,7 @@ repositories touched — and whether the services behind them are answering righ
 *Private — names withheld*
 
 ```
-private repo #1                     770  ██████████████████
+private repo #1                     801  ██████████████████
 private repo #2                     249  ██████░░░░░░░░░░░░
 private repo #3                     164  ████░░░░░░░░░░░░░░
 private repo #4                     106  ██░░░░░░░░░░░░░░░░
@@ -139,7 +139,7 @@ satusehat-integration-node           90  ██████████░░░
 ivanwilliammd.github.io              11  █░░░░░░░░░░░░░░░░░
 ```
 
-37 private repositories · 1984 commits (names withheld)
+37 private repositories · 2016 commits (names withheld)
 
 **Languages by bytes in those repositories**
 
@@ -156,16 +156,16 @@ Rust         ██░░░░░░░░░░░░░░░░    0.99 MB
 
 | Service | Code | Latency |
 |---|---:|---:|
-| Portfolio site | OK | 896 ms |
-| IVAI | OK | 909 ms |
-| IVAI Link | OK | 917 ms |
-| SmarTerm | OK | 1497 ms |
-| SmartClaim | OK | 980 ms |
-| WISH | OK | 334 ms |
-| Clinix | OK | 1387 ms |
-| SPECTRA | OK | 1316 ms |
-| Pay | OK | 2826 ms |
-| IvanMD Identity | OK | 1815 ms |
+| Portfolio site | OK | 895 ms |
+| IVAI | OK | 1132 ms |
+| IVAI Link | OK | 1230 ms |
+| SmarTerm | OK | 1336 ms |
+| SmartClaim | OK | 1212 ms |
+| WISH | OK | 247 ms |
+| Clinix | OK | 1382 ms |
+| SPECTRA | OK | 1096 ms |
+| Pay | OK | 2589 ms |
+| IvanMD Identity | OK | 1573 ms |
 
 <sub>Measured from the GitHub API and real HTTP responses — what shipped, not how long an editor was open. Refreshed daily by [`.github/workflows/metrics.yml`](.github/workflows/metrics.yml).</sub>
 <!--METRICS:END-->
