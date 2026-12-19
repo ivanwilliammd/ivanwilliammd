@@ -105,13 +105,13 @@ shipped work rose. This block therefore measures **what landed** — commits, pu
 repositories touched — and whether the services behind them are answering right now.
 
 <!--METRICS:START-->
-**Window:** last 30 days · updated 2026-12-18 00:35 UTC
+**Window:** last 30 days · updated 2026-12-19 00:30 UTC
 
 | Shipped | Count |
 |---|---:|
-| Commits | **2389** |
-| Pull requests opened | **49** |
-| Pull requests merged | **38** |
+| Commits | **2398** |
+| Pull requests opened | **60** |
+| Pull requests merged | **44** |
 | Reviews given | **0** |
 | Active days | **30/30** |
 | Private contributions | **0** (names withheld) |
@@ -124,50 +124,50 @@ repositories touched — and whether the services behind them are answering righ
 *Private — names withheld*
 
 ```
-private repo #1                     948  ██████████████████
-private repo #2                     252  █████░░░░░░░░░░░░░
-private repo #3                      91  ██░░░░░░░░░░░░░░░░
-private repo #4                      89  ██░░░░░░░░░░░░░░░░
-private repo #5                      62  █░░░░░░░░░░░░░░░░░
+private repo #1                     981  ██████████████████
+private repo #2                     253  █████░░░░░░░░░░░░░
+private repo #3                      99  ██░░░░░░░░░░░░░░░░
+private repo #4                      91  ██░░░░░░░░░░░░░░░░
+private repo #5                      68  █░░░░░░░░░░░░░░░░░
 ```
 
 *Public*
 
 ```
-satusehat-integration                16  ██████████████████
-ivanwilliammd.github.io              11  ████████████░░░░░░
-satusehat-integration-node            7  ████████░░░░░░░░░░
-satusehat-integration-python          6  ███████░░░░░░░░░░░
-satusehat-integration-go              2  ██░░░░░░░░░░░░░░░░
+ivanwilliammd.github.io              11  ██████████████████
+satusehat-integration                11  ██████████████████
+satusehat-integration-go              2  ███░░░░░░░░░░░░░░░
+satusehat-integration-node            2  ███░░░░░░░░░░░░░░░
+satusehat-integration-python          2  ███░░░░░░░░░░░░░░░
 ```
 
-39 private repositories · 2243 commits (names withheld)
+39 private repositories · 2339 commits (names withheld)
 
 **Languages by bytes in those repositories**
 
 ```
-PHP          ██████████████████   11.66 MB
-Vue          ████░░░░░░░░░░░░░░    2.71 MB
-Python       ███░░░░░░░░░░░░░░░    1.88 MB
-TypeScript   ███░░░░░░░░░░░░░░░    1.70 MB
-Rust         ██░░░░░░░░░░░░░░░░    0.99 MB
+PHP          ██████████████████   12.90 MB
+Vue          ████░░░░░░░░░░░░░░    3.14 MB
+Python       ███░░░░░░░░░░░░░░░    1.91 MB
+TypeScript   ██░░░░░░░░░░░░░░░░    1.71 MB
 JavaScript   █░░░░░░░░░░░░░░░░░    0.74 MB
+Blade        █░░░░░░░░░░░░░░░░░    0.45 MB
 ```
 
 **Live services** (HTTP code · latency, checked now)
 
 | Service | Code | Latency |
 |---|---:|---:|
-| Portfolio site | OK | 978 ms |
-| IVAI | OK | 986 ms |
-| IVAI Link | OK | 1010 ms |
-| SmarTerm | OK | 1294 ms |
-| SmartClaim | OK | 1025 ms |
-| WISH | OK | 463 ms |
-| Clinix | OK | 1405 ms |
-| SPECTRA | OK | 1556 ms |
-| Pay | OK | 2958 ms |
-| IvanMD Identity | OK | 1808 ms |
+| Portfolio site | OK | 1081 ms |
+| IVAI | OK | 1159 ms |
+| IVAI Link | OK | 1473 ms |
+| SmarTerm | OK | 839 ms |
+| SmartClaim | OK | 1174 ms |
+| WISH | OK | 554 ms |
+| Clinix | OK | 1211 ms |
+| SPECTRA | OK | 1232 ms |
+| Pay | OK | 2396 ms |
+| IvanMD Identity | OK | 3868 ms |
 
 <sub>Measured from the GitHub API and real HTTP responses — what shipped, not how long an editor was open. Refreshed daily by [`.github/workflows/metrics.yml`](.github/workflows/metrics.yml).</sub>
 <!--METRICS:END-->
